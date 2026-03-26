@@ -41,7 +41,7 @@ login failed for IP 192.168.1.10`);
       
 
       const res = await axios.post(
-        "http://localhost:5000/api/analyze",
+        "https://ai-secure-data-intelligence-platform-ngis.onrender.com/api/analyze",
         formData,
         {
           headers: { "Content-Type": "multipart/form-data" },
